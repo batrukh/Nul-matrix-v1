@@ -1,6 +1,6 @@
 # 3D: code and data for the paper
 
-"Threshold, nucleation and disorder pinning in a chiral three-dimensional network of phase links with a conserved budget" (V. Batrukh, 2026). Preprint v1.0: [doi:10.5281/zenodo.24599194](https://doi.org/10.5281/zenodo.24599194). This code (release v3d-1.0): [doi:10.5281/zenodo.24598603](https://doi.org/10.5281/zenodo.24598603).
+"Threshold, nucleation and disorder pinning in a chiral three-dimensional network of phase links with a conserved budget" (V. Batrukh, 2026). Preprint v1.1: [doi:10.5281/zenodo.24723231](https://doi.org/10.5281/zenodo.24723231); v1.0: [doi:10.5281/zenodo.24599194](https://doi.org/10.5281/zenodo.24599194). This code: release v3d-1.1 [doi:10.5281/zenodo.24723196](https://doi.org/10.5281/zenodo.24723196); release v3d-1.0 [doi:10.5281/zenodo.24598603](https://doi.org/10.5281/zenodo.24598603).
 
 Release v3d-1.1 adds the checks of version 1.1 of the preprint (answers to two reviews of v1.0): `runs/r491/` (drift of the total intensity, time step, thresholds $s_0^*(L)$ for $L=12$--40 by exact Bloch reduction of the Jacobian in `bloch/bloch491.py`, rank of the loop space in `rank/`, stiffness tensor) and the v1.1 LaTeX source and figures in `paper/` (`figs/src/figs3d_v11.py`).
 
