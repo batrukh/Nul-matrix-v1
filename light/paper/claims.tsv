@@ -1,0 +1,16 @@
+id	section	claim	queries (| separated)
+C1	3	Compact U(1) lattice gauge Hamiltonian derived from network/link-phase equations	emergent compact U(1) gauge|emergent electrodynamics lattice|emergent gauge field classical network|emergent photon from oscillators
+C2	3	Exact Gauss law from gauge invariance of thread equations	emergent Gauss law|Gauss law constraint emergent|local constraint emergent gauge theory
+C3	3	Coupling g^2 = hbar*sqrt(f''/K) from microscopic stiffness	emergent gauge coupling microscopic|emergent fine structure constant|effective gauge coupling spin ice
+C4	4	2D small-torus exact diagonalization of compact U(1) transition	exact diagonalization U(1) lattice gauge|Hamiltonian compact U(1) small lattice|quantum link model exact diagonalization
+C5	5	Coulomb phase on Kuhn (Freudenthal) lattice, first-order transition beta_c	compact U(1) phase transition first order|compact QED Coulomb phase Monte Carlo|U(1) lattice gauge transition order
+C6	5	Kuhn/Freudenthal simplicial lattice for gauge theory	Freudenthal triangulation|Kuhn triangulation lattice|simplicial lattice gauge theory|random lattice gauge theory|lattice gauge theory triangulated
+C7	6	Massless photon two polarizations, GEVP on lattice	photon correlator compact U(1)|photon Coulomb phase lattice Monte Carlo|massless photon U(1) lattice
+C8	6	Photon velocity renormalization near beta_c, finite-volume gap	speed of light emergent photon renormalization|photon velocity spin ice|finite size photon compact U(1)
+C9	7	Charge renormalization ceiling alpha ~ 1/10.5, tadpole Z	renormalized charge compact U(1)|maximal coupling compact QED|triviality U(1) lattice|tadpole improvement U(1)
+C10	8	Vacuum birefringence q^2/96 from cubic lattice, zero along (111)	lattice birefringence photon|vacuum birefringence Lorentz violation|discrete space photon dispersion anisotropy|cubic lattice photon anisotropy
+C11	8	GRB bound on lattice spacing a < 1e-30 m from d=6 birefringence	gamma-ray burst birefringence|GRB polarization Lorentz violation|dimension six photon Lorentz violation|nonminimal photon sector constraints
+C12	9	Monopoles heavy, M ~ 19.7 beta, Dirac condition	monopole mass compact U(1)|monopoles compact QED lattice|DeGrand Toussaint monopoles
+C13	9	Wound (no-world region) = confinement, world = Coulomb in one g^2(rho,psi)	confinement interface Coulomb phase|space dependent coupling confinement|bag model compact U(1)|domain wall confinement deconfinement
+C14	1	Emergent photons known: quantum spin ice, string nets	emergent photon quantum spin ice|string net condensation light|emergent quantum electrodynamics|artificial light
+C15	10	Light from network models / causal sets / spin networks	emergent light spin networks|quantum graphity|photon from network model|emergent gauge from causal set

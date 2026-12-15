@@ -1,0 +1,16 @@
+16 16 0.52 1 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.52 2 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.52 3 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.52 4 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.52 5 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.52 6 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.52 7 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.52 8 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.55 1 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.55 2 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.55 3 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.55 4 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.55 5 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.55 6 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.55 7 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
+16 16 0.55 8 cold 1000 2000 /mnt/project-files/model/s52/q3/runs_p
