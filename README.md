@@ -9,6 +9,8 @@ Z₂ vortices. The paper also reports negative results (no long-range gravity, n
 
 **3D paper (2026):** *Threshold, nucleation and disorder pinning in a chiral three-dimensional network of phase links with a conserved budget* — preprint v1.2 [doi:10.5281/zenodo.24865487](https://doi.org/10.5281/zenodo.24865487) (v1.1: [doi:10.5281/zenodo.24723231](https://doi.org/10.5281/zenodo.24723231); v1.0: [doi:10.5281/zenodo.24599194](https://doi.org/10.5281/zenodo.24599194)); code, criteria and results in [`3d/`](3d/README.md), release v3d-1.2 [doi:10.5281/zenodo.24865259](https://doi.org/10.5281/zenodo.24865259) (v3d-1.1: [doi:10.5281/zenodo.24723196](https://doi.org/10.5281/zenodo.24723196); v3d-1.0: [doi:10.5281/zenodo.24598603](https://doi.org/10.5281/zenodo.24598603)).
 
+**Light paper (2026):** *Light from threads: an emergent compact U(1) gauge theory on a tetrahedral network, and what it does not give* — preprint v1.0 (DOI to follow); code, criteria and results in [`light/`](light/README.md), release light-1.0.
+
 **Companion papers (separate code archives on Zenodo):** *Alice strings read soft photons: Z₂ defects of an SO(5) order parameter on a lattice of links* — preprint v1.1 [doi:10.5281/zenodo.24619931](https://doi.org/10.5281/zenodo.24619931), code and data v1.1 [doi:10.5281/zenodo.24619965](https://doi.org/10.5281/zenodo.24619965) (v1.0: [doi:10.5281/zenodo.24226818](https://doi.org/10.5281/zenodo.24226818), code [doi:10.5281/zenodo.24227473](https://doi.org/10.5281/zenodo.24227473)); *Ordered domains born from self-sustained lattice chaos: a sharp supply window and frozen coarsening* — preprint, all versions [doi:10.5281/zenodo.24161170](https://doi.org/10.5281/zenodo.24161170).
 
 Names of quantities in the source follow the paper.

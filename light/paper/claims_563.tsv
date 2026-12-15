@@ -1,0 +1,4 @@
+id	section	claim	queries (| separated)
+C16	5	Compact U(1) lattice gauge theory on the body-centred cubic lattice with tetrahedral plaquettes (permutohedral A3* lattice)	body-centered cubic lattice gauge theory|bcc lattice U(1) gauge|permutohedral lattice gauge theory|tetrahedral plaquettes gauge theory|lattice gauge theory triangulated lattice Freudenthal
+C17	8	Photon birefringence at order q^4 on a cubic-symmetric lattice, zeros along fourfold and threefold axes	lattice photon birefringence cubic symmetry|lattice Maxwell dispersion anisotropy polarization splitting|photonic crystal birefringence cubic long wavelength|acoustic axes cubic crystals transverse waves degenerate
+C18	8	Freudenthal/Kuhn triangulation equivalent to permutohedral lattice A_n* Delaunay	Freudenthal triangulation permutohedral|Kuhn triangulation A_n star lattice|Coxeter Kuhn triangulation symmetry
