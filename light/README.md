@@ -1,6 +1,6 @@
 # Light from threads — code and analysis scripts
 
-Code record for the preprint "Light from threads: an emergent compact U(1) gauge theory on a tetrahedral network, and what it does not give" (V. Batrukh, 2026). The classical thread model itself is in the code record of the 3D paper (doi:10.5281/zenodo.24865259).
+Code record for the preprint "Light from threads: an emergent compact U(1) gauge theory on a tetrahedral network, and what it does not give" (V. Batrukh, 2026), [doi:10.5281/zenodo.25239595](https://doi.org/10.5281/zenodo.25239595)). This code: [doi:10.5281/zenodo.25238758](https://doi.org/10.5281/zenodo.25238758). The classical thread model itself is in the code record of the 3D paper (doi:10.5281/zenodo.24865259).
 
 Python 3.11+, numpy, scipy, numba (Monte Carlo), sympy (exact expansion), matplotlib (figures). Scripts use absolute paths under `/mnt/project-files/model/s52`; either place `s52/` there (e.g. `ln -s "$PWD/s52" /mnt/project-files/model/s52`) or replace that prefix with `sed`.
 
